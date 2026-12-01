@@ -1,0 +1,14 @@
+{% extends "base.html" %}{% block title %}Career Pivot Simulator | Your next chapter{% endblock %}
+{% block content %}
+<section class="hero">
+ <div class="hero-copy"><span class="eyebrow">CAREER TRANSITION, MADE CLEARER</span>
+  <h1>Your next career move<br><em>starts with a plan.</em></h1>
+  <p>Understand where your skills stand, discover what a new role requires, compare estimated salaries and build a roadmap for your next chapter.</p>
+  <div class="hero-actions"><a class="btn primary" href="{{ url_for('main.register') }}">Build my career plan <span>→</span></a><a class="text-link" href="{{ url_for('main.login') }}">I already have an account</a></div>
+  <div class="trust-row"><span>✓ Skills gap analysis</span><span>✓ Salary estimates</span><span>✓ Personal roadmap</span></div>
+ </div>
+ <div class="hero-visual"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="hero-card card-main"><div class="card-top"><span>CAREER MATCH</span><span class="live-dot"></span></div><div class="score-ring"><strong>78%</strong><small>match</small></div><div class="mini-lines"><i></i><i></i><i></i></div><div class="card-bottom"><span>Data Analyst</span><b>+ Next step</b></div></div><div class="float-chip chip-a">↗ Skill growth</div><div class="float-chip chip-b">◎ Your roadmap</div><div class="hero-spark">✦</div></div>
+</section>
+<section class="feature-strip"><div><b>01</b><span><strong>Know your strengths</strong><small>Map the skills you already have.</small></span></div><div><b>02</b><span><strong>Spot the gaps</strong><small>See what your target role needs.</small></span></div><div><b>03</b><span><strong>Move with purpose</strong><small>Follow a clear learning roadmap.</small></span></div></section>
+<section class="section intro-section"><span class="eyebrow">A SMARTER WAY TO SWITCH</span><h2>Make the move with<br><em>more confidence.</em></h2><p>Career Pivot Simulator turns a big career question into manageable, practical steps.</p></section>
+{% endblock %}

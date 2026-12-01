@@ -1,0 +1,11 @@
+Career Pivot Simulator - Paid Tools and Services
+
+No paid or premium tools, APIs, platforms, or services are required by this project.
+
+The application runs locally using free/open-source software:
+- Python: https://www.python.org/
+- Flask: https://flask.palletsprojects.com/
+- SQLite: https://www.sqlite.org/
+- GitHub (free repository option): https://github.com/
+
+No paid API keys or external service credentials are used.

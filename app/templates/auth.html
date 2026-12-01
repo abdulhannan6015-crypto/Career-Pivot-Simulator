@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% block title %}{{ 'Create account' if mode=='register' else 'Log in' }} | Career Pivot{% endblock %}
+{% block content %}<section class="auth-wrap"><div class="auth-aside"><span class="eyebrow">YOUR FUTURE, IN FOCUS</span><h1>{{ 'Start building' if mode=='register' else 'Welcome back' }}<br><em>your next move.</em></h1><p>Your skills tell a story. Let's find the next opportunity that fits.</p><div class="aside-stat"><strong>One step at a time.</strong><span>Profile → Analysis → Roadmap</span></div></div>
+<div class="form-card"><span class="eyebrow">{{ 'JOIN THE PLATFORM' if mode=='register' else 'YOUR WORKSPACE' }}</span><h2>{{ 'Create your account' if mode=='register' else 'Log in to continue' }}</h2><p class="muted">{{ 'Save your profile and career simulations.' if mode=='register' else 'Pick up where you left off.' }}</p>
+<form method="post" class="stack-form">
+{% if mode=='register' %}<label>Full name<input name="name" required maxlength="80" placeholder="Your name"></label>{% endif %}
+<label>Email address<input type="email" name="email" required placeholder="you@example.com"></label>
+<label>Password<input type="password" name="password" required minlength="8" placeholder="At least 8 characters"></label>
+<button class="btn primary full" type="submit">{{ 'Create account' if mode=='register' else 'Log in' }} <span>→</span></button></form>
+<p class="form-switch">{% if mode=='register' %}Already registered? <a href="{{ url_for('main.login') }}">Log in</a>{% else %}New here? <a href="{{ url_for('main.register') }}">Create an account</a>{% endif %}</p></div></section>{% endblock %}
